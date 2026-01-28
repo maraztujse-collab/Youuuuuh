@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Maryam ❤️</title>
+<style>
+body{
+  background: url('https://i.ibb.co/0VfYrF5/pink-bow.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color:white;
+  font-family: 'Arial', sans-serif;
+  text-align:center;
+  padding:40px;
+}
+button{
+  padding:14px 28px;
+  margin:12px;
+  background:#ff4d6d;
+  border:none;
+  border-radius:12px;
+  font-size:18px;
+  color:white;
+  cursor:pointer;
+}
+.screen{
+  display:none;
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+.active{
+  display:block;
+}
+p{
+  text-align:left;
+  max-width:600px;
+  margin:auto;
+  font-size:16px;
+  line-height:1.6;
+}
+h1, h2{
+  margin-bottom:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="s1" class="screen active">
+<h1>Welcome Maryam ❤️</h1>
+<p>My dearest Maryam, I created this special little journey just for you. Open it, follow along, and feel all the love and care I have for you. Every word here is from my heart to yours.</p>
+<button onclick="show('s2')">Start</button>
+</div>
+
+<div id="s2" class="screen">
+<h2>Special Messages 💖</h2>
+<p>Maryam, you are the light of my life, the most beautiful soul I have ever met. Every moment spent with you fills me with happiness beyond words. I cherish every laugh, every smile, and every memory we make together. You are my everything, and I promise to always stand by you, support you, and love you endlessly.</p>
+<button onclick="show('s3')">Next</button>
+</div>
+
+<div id="s3" class="screen">
+<h2>Choose Your Surprise 💝</h2>
+<button onclick="setMsg('Maryam, you are my eternal love. Every day I wake up feeling grateful to have you in my life. You complete me in ways I never thought possible, and I will love you more with each passing moment. ❤️')">Love</button>
+<button onclick="setMsg('Maryam, I miss you so deeply when we are apart. Every second without you feels like an eternity. You are my heart, my soul, and my sweetest memory. I cannot wait to hold you close and never let go. 😘')">Miss You</button>
+<button onclick="setMsg('Maryam, you are my Queen 👑. Your grace, your beauty, and your kindness captivate me every single day. I promise to honor and cherish you forever, my beloved Queen, my love, my everything.')">Queen</button>
+<br>
+<button onclick="show('s4')">Next</button>
+</div>
+
+<div id="s4" class="screen">
+<h2 id="msg">💖</h2>
+<p>Maryam, no matter what, I will always love you and stay by your side. You are my world, my happiness, and my forever.</p>
+</div>
+
+<script>
+function show(id){
+  document.querySelectorAll('.screen').forEach(e=>e.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+function setMsg(t){
+  document.getElementById('msg').innerText = t;
+}
+</script>
+
+</body>
+</html>
